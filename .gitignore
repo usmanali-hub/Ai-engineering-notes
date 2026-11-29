@@ -5,3 +5,5 @@ __pycache__/
 .ruff_cache/
 .venv/
 .env
+llm/pdf-parsing-library-comparison/sample_text.pdf
+llm/pdf-parsing-library-comparison/sample_scanned.pdf
